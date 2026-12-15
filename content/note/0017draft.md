@@ -1,6 +1,7 @@
 ---
 title: "Building a Custom Vertical Gel Electrophoresis System"
 date: 2026-12-13
+lastmod: 2026-12-15
 draft: 
 categories:
     - EXPERIMENT
@@ -17,5 +18,13 @@ They are majorily due to the insufficient available area (~ 85 × 85 mm) of the 
 This drived me to find a proper system for these tasks. Years ago, date back to the first generation of Sanger sequencing, scientists used huge glass to seperate DNA. Such system is either thrown away or expensive to purchase a new one. So, after consulting with some experts who had co-exited with this system, I realized that it is possible to assemble a similar by myself in lab.
 - Prof. Cai explained the key processes handling the huge gel electrophoresis system, which he observed in laboratory of Robertson. Also, Prof. Robertson told me that the large glass was just custom-made by local glass shop. Just soaping it finely before experiments.
 
-Thus, after collecting parameters of frequently seen systems, I decided to made my vertical electrophoresis system 250 × 250 mm, with working area of ~ 200 × 200 mm.
+Thus, after collecting parameters of frequently seen systems, I decided to made my vertical electrophoresis system 250  250 mm, with working area of ~ 200 × 200 mm.
 
+|Component|Material|Specification|Qty|Unit Price (CNY)|(USD)|
+|---|---|---|---:|---:|---:|
+|Main chamber|Acrylic (PMMA)|Custom|1|560|84|
+|Glass plate|Float glass|250 × 250 × 3 mm;<br>250 × 230 × 3 mm|1|44|7|
+|Spacer|Acrylic (PMMA)|250 × 20 × 1.8 mm|2|45|7|
+|Electrode|Platinum|From Mini-PROTEAN Tetra|2|-|-|
+|Gasket|Silicone|Custom 1A + 2B|1|90|13|
+|Connector|Brass|From Mini-PROTEAN Tetra|2|-|-|
