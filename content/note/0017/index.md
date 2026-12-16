@@ -31,5 +31,8 @@ Thus, after collecting parameters of frequently seen systems, I decided to made 
 |Gasket|Silicone|Custom 1[A](attachments/CAD_for_sealing_strip_A.dxf) + 2[B](attachments/CAD_for_sealing_strip_B.dxf)|1|90|13|
 |Connector|Brass|From Mini-PROTEAN Tetra|2|-|-|
 
+## Assembly and quality control
+
+
 ## Acknowledgment
 I thank Dr. Qiliang Cai, Mr. Feng Yu, and Dr. Erle Robertson for advice and technical support during the process.
