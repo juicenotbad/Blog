@@ -20,7 +20,7 @@ This drived me to find a proper system for these tasks. Years ago, date back to 
 
 Thus, after collecting parameters of frequently seen systems, I decided to made my vertical electrophoresis system 250  250 mm, with working area of ~ 200 × 200 mm.
 
-|Component|Material|Specification|Qty|Unit Price (CNY)|(USD)|
+|Component|Material|Specification|Qty|Subtotal (CNY)|(USD)|
 |---|---|---|---:|---:|---:|
 |Main chamber|Acrylic (PMMA)|Custom|1|560|84|
 |Glass plate|Float glass|250 × 250 × 3 mm;<br>250 × 230 × 3 mm|1|44|7|
