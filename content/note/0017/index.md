@@ -1,7 +1,7 @@
 ---
 title: "Building a Custom Vertical Gel Electrophoresis System"
 date: 2026-12-13
-lastmod: 2026-12-16
+lastmod: 2026-12-23
 draft: 
 categories:
     - EXPERIMENT
@@ -30,9 +30,11 @@ Thus, after collecting parameters of frequently seen systems, I decided to made 
 |Electrode|Platinum|From Mini-PROTEAN Tetra|2|-|-|
 |Gasket|Silicone|Custom 1[A](attachments/CAD_for_sealing_strip_A.dxf) + 2[B](attachments/CAD_for_sealing_strip_B.dxf)|1|90|13|
 |Connector|Brass|From Mini-PROTEAN Tetra|2|-|-|
+|Comb|PLA|3D Printed by Bambu Lab H2C|Custom|1|1|0.1| 
 
+Note: **.dxf** files available for customed components.
 ## Assembly and quality control
-
+![Overview](images/image1.jpg)
 
 ## Acknowledgment
-I thank Dr. Qiliang Cai, Mr. Feng Yu, and Dr. Erle Robertson for advice and technical support during the process.
+I thank Dr. Qiliang Cai, Mr. Feng Yu, Mr. Gaoshuai Zhang, and Dr. Erle Robertson for advice and technical support during the process.
