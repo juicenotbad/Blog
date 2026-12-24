@@ -25,22 +25,34 @@ Thus, after collecting parameters of frequently seen systems, I decided to made 
 |Component|Material|Specification|Qty|Subtotal (CNY)|(USD)|
 |---|---|---|---:|---:|---:|
 |Main chamber|Acrylic (PMMA)|Custom [detail](attachments/CAD_for_main_tank.dxf)|1|560|84|
-|Glass plate|Float glass|250 × 250 × 3 mm;<br>250 × 230 × 3 mm|1|44|7|
+|Glass plate|Float glass|250 × 250 × 3 mm/<br>250 × 230 × 3 mm|1|44|7|
 |Spacer|Acrylic (PMMA)|250 × 20 × 1.8 mm|2|45|7|
 |Electrode|Platinum|From *Mini-PROTEAN Tetra*|2|-|-|
 |Gasket|Silicone|Custom 1[A](attachments/CAD_for_sealing_strip_A.dxf) + 2[B](attachments/CAD_for_sealing_strip_B.dxf)|1|90|13|
 |Connector|Brass|From *Mini-PROTEAN Tetra*|2|-|-|
-|Comb|PLA|3D Printed by *Bambu Lab H2C*|1|1|0.1| 
+|Comb|PLA|3D Printed by *Bambu Lab H2C*; [1](attachments/CAD_for_1.8_1-well_comb-Body.stl)/[24](attachments/CAD_for_1.8_24-well_comb-Body.stl)-well|1|1|0.1|
 
-Note: **.dxf** files available for customed components.
+**Design files:** **DXF** files for custom fabrication and **STL** files for 3D printing are available for download.
 
 ## Assembly and quality control
+1. Tank Assembly
+The acrylic panels were assembled (by producer) using acrylic solvent cement to form the upper and lower buffer chambers. Following assembly, the tank was left in a well-ventilated area to allow the volatile components of the acrylic cement to dissipate.
+
+2. Electrode Installation
+The electrodes were secured in place using hot-melt glue. LEGO Techinic&reg; like components were incorporated as auxilary supports for the electrical terminals.
+
+3. Gel Casting
+Before gel casting, the bottom and both sides of the glass plate assembly were sealed with transparent adhesive tape. Four binder clips were applied to each side of the assembly in a symmetrical arrangement to ensure a tight seal.
+
+4. Quality Control
+Prior to routine use, the assembled apparatus was inspected for structural integrity, leakage, and electrical safety. Its electrophoresis performace was subsequently evaluated using DNA samples in PAGE.
+
 {{<figure
     default=true
     src="images/image1.jpg"
     alt="Electrophoresis tank"
     title="Fig.1 Custom-built electrophoresis tank."
-    caption="Upper and lower tanks connected by gel in the middle."
+    caption="Upper and lower chambers connected by gel in the middle. A 8% PAGE is running under 300 V."
     attr="**Photo by QHuang**"
 >}}
 
